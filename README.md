@@ -44,11 +44,14 @@ This project demonstrates modern frontend development skills, including:
    ```
 
 3. **Configure API Key**
-
-   > **Note:** The API key is not included in this repository for security reasons.
+   > **Security Note:** This project uses environment variables to secure sensitive data.
    1. Get a free API key from [OpenWeatherMap](https://openweathermap.org/).
-   2. Open `src/App.jsx`.
-   3. Replace the placeholder in the `API_KEY` variable with your own key.
+   2. Create a file named `.env` in the root directory (same level as `package.json`).
+   3. Add the following line to the file:
+      ```env
+      VITE_API_KEY=your_api_key_here
+      ```
+   4. Save the file. variable with your own key.
 
 4. **Run the application**
    ```bash
